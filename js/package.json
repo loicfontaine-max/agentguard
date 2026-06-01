@@ -1,0 +1,19 @@
+{
+  "name": "agentguard",
+  "version": "1.0.0",
+  "description": "Scan the text an AI agent is about to send for leaked secrets, payment cards, IBANs, SSNs, suspicious links and prompt-injection — before it leaves. Zero dependencies.",
+  "type": "module",
+  "main": "./agentguard.mjs",
+  "exports": "./agentguard.mjs",
+  "types": "./agentguard.d.ts",
+  "files": ["agentguard.mjs", "agentguard.d.ts"],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["ai-agents", "llm", "guardrails", "ai-safety", "prompt-injection", "secrets-detection", "pii", "dlp", "security"],
+  "license": "MIT",
+  "homepage": "https://qorami.fr"
+}

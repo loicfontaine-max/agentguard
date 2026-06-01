@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentguard"
+version = "1.0.0"
+description = "Scan the text an AI agent is about to send for leaked secrets, payment cards, IBANs, SSNs, suspicious links and prompt-injection — before it leaves. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["ai-agents", "llm", "guardrails", "ai-safety", "prompt-injection", "secrets-detection", "pii", "dlp", "security"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://qorami.fr"
+
+[tool.setuptools]
+py-modules = ["agentguard"]
